@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online - Royal Crumb</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">
+            <span class="logo-icon">👑</span> Royal <span>Crumb</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="promotions.html">Promotions</a>
+            <a href="order.html" class="nav-highlight active">Order Online</a>
+            <a href="contact.html">Contact</a>
+            <a href="staff.html">Staff</a>
+        </div>
+    </nav>
+
+    <div class="page-content container">
+        <h2 class="section-title">Royal Selection</h2>
+        <p class="section-subtitle">Select your treats and proceed to checkout</p>
+        <div class="divider"></div>
+
+        <div class="order-container">
+            <!-- Left Column: Menu Items -->
+            <div class="order-menu">
+                
+                <!-- Classics -->
+                <div class="order-category">
+                    <h3><i class="fas fa-cookie"></i> Classic Flavours</h3>
+                    
+                    <div class="menu-item-row">
+                        <div class="item-info">
+                            <h4>Original Glazed</h4>
+                            <p>Our signature royal glaze</p>
+                        </div>
+                        <div class="item-price">$2.50</div>
+                        <input type="number" class="quantity-input" data-name="Original Glazed" data-price="2.50" value="0" min="0">
+                    </div>
+
+                    <div class="menu-item-row">
+                        <div class="item-info">
+                            <h4>Cinnamon Sugar</h4>
+                            <p>Coated in sweet cinnamon</p>
+                        </div>
+                        <div class="item-price">$2.50</div>
+                        <input type="number" class="quantity-input" data-name="Cinnamon Sugar" data-price="2.50" value="0" min="0">
+                    </div>
+
+                    <div class="menu-item-row">
+                        <div class="item-info">
+                            <h4>Vanilla Frosted</h4>
+                            <p>Smooth vanilla icing</p>
+                        </div>
+                        <div class="item-price">$2.75</div>
+                        <input type="number" class="quantity-input" data-name="Vanilla Frosted" data-price="2.75" value="0" min="0">
+                    </div>
+
+                    <div class="menu-item-row">
+                        <div class="item-info">
+                            <h4>Chocolate Frosted</h4>
+                            <p>Rich chocolate topping</p>
+                        </div>
+                        <div class="item-price">$2.75</div>
+                        <input type="number" class="quantity-input" data-name="Chocolate Frosted" data-price="2.75" value="0" min="0">
+                    </div>
+                </div>
+
+                <!-- Premium -->
+                <div class="order-category">
+                    <h3><i class="fas fa-crown"></i> Premium Flavours</h3>
+                    
+                    <div class="menu-item-row">
+                        <div class="item-info">
+                            <h4>Strawberry Dream</h4>
+                            <p>Strawberry glaze + sprinkles</p>
+                        </div>
+                        <div class="item-price">$3.50</div>
+                        <input type="number" class="quantity-input" data-name="Strawberry Dream" data-price="3.50" value="0" min="0">
+                    </div>
+
+                    <div class="menu-item-row">
+                        <div class="item-info">
+                            <h4>Nutella Bliss</h4>
+                            <p>Filled with Nutella</p>
+                        </div>
+                        <div class="item-price">$3.75</div>
+                        <input type="number" class="quantity-input" data-name="Nutella Bliss" data-price="3.75" value="0" min="0">
+                    </div>
+
+                    <div class="menu-item-row">
+                        <div class="item-info">
+                            <h4>Cookies & Cream</h4>
+                            <p>Oreo topped delight</p>
+                        </div>
+                        <div class="item-price">$3.50</div>
+                        <input type="number" class="quantity-input" data-name="Cookies & Cream" data-price="3.50" value="0" min="0">
+                    </div>
+                </div>
+
+                <!-- Special Combos -->
+                <div class="order-category">
+                    <h3><i class="fas fa-gift"></i> Special Combos</h3>
+                    
+                    <div class="menu-item-row">
+                        <div class="item-info">
+                            <h4>Party Box</h4>
+                            <p>12 Assorted Donuts</p>
+                        </div>
+                        <div class="item-price">$25.00</div>
+                        <input type="number" class="quantity-input" data-name="Party Box" data-price="25.00" value="0" min="0">
+                    </div>
+
+                    <div class="menu-item-row">
+                        <div class="item-info">
+                            <h4>Chocolate Lover's Box</h4>
+                            <p>6 Chocolate Donuts</p>
+                        </div>
+                        <div class="item-price">$15.00</div>
+                        <input type="number" class="quantity-input" data-name="Chocolate Lover Box" data-price="15.00" value="0" min="0">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Cart Summary -->
+            <div class="cart-summary">
+                <h3>Your Order</h3>
+                <div id="cart-items">
+                    <p style="color:#888; text-align:center;">Your cart is empty.</p>
+                </div>
+                
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-price">$0.00</span>
+                </div>
+
+                <div style="margin-top: 20px;">
+                    <a href="contact.html" class="btn btn-gold" style="width: 100%; text-align: center; display: block;">
+                        Proceed to Checkout <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2023 Royal Crumb Minis.</div>
+    </footer>
+
+    <!-- Script for Basic Cart Functionality -->
+    <script>
+        const inputs = document.querySelectorAll('.quantity-input');
+        const cartDiv = document.getElementById('cart-items');
+        const totalSpan = document.getElementById('cart-total-price');
+
+        function updateCart() {
+            let total = 0;
+            let html = '';
+            let hasItems = false;
+
+            inputs.forEach(input => {
+                const qty = parseInt(input.value);
+                if (qty > 0) {
+                    hasItems = true;
+                    const name = input.getAttribute('data-name');
+                    const price = parseFloat(input.getAttribute('data-price'));
+                    const itemTotal = qty * price;
+                    total += itemTotal;
+
+                    html += `
+                        <div class="cart-item">
+                            <span>${name} x ${qty}</span>
+                            <span>$${itemTotal.toFixed(2)}</span>
+                        </div>
+                    `;
+                }
+            });
+
+            if (hasItems) {
+                cartDiv.innerHTML = html;
+            } else {
+                cartDiv.innerHTML = '<p style="color:#888; text-align:center;">Your cart is empty.</p>';
+            }
+            
+            totalSpan.innerText = '$' + total.toFixed(2);
+        }
+
+        // Add event listeners to all inputs
+        inputs.forEach(input => {
+            input.addEventListener('change', updateCart);
+            input.addEventListener('input', updateCart);
+        });
+    </script>
+</body>
+</html>
